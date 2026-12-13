@@ -216,15 +216,7 @@ _Note: Correctness and faithfulness scores are based on LLM-as-a-Judge evaluatio
 ## Deployment
 
 The application is deployed using Streamlit Community Cloud.
-
-To deploy your own instance:
-
-1. Push the project to a GitHub repository.
-2. Open [Streamlit Community Cloud](https://share.streamlit.io/).
-3. Connect your GitHub account.
-4. Select the project repository and `app.py` as the main file.
-5. Add `GROQ_API_KEY` under App Settings → Secrets.
-6. Deploy the application.
+https://data-engineering-assistant-rag.streamlit.app/?utm_source=chatgpt.com
 
 ## License
 
