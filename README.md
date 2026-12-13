@@ -50,15 +50,16 @@ The application follows this RAG workflow:
 
 ## Technology Stack
 
-| Technology                | Purpose                          |
-| ------------------------- | -------------------------------- |
-| Python                    | Core programming language        |
-| LangChain                 | RAG pipeline and LLM integration |
-| Groq                      | Language model inference         |
-| ChromaDB                  | Vector database                  |
-| Sentence Transformers     | Text embeddings                  |
-| Streamlit                 | Interactive user interface       |
-| Streamlit cloud community | Embedding model hosting          |
+| Technology                | Purpose                                            |
+| ------------------------- | -------------------------------------------------- |
+| Python                    | Core programming language                          |
+| LangChain                 | RAG pipeline and LLM integration                   |
+| Groq                      | Language model inference                           |
+| ChromaDB                  | Vector database                                    |
+| Sentence Transformers     | Text embeddings                                    |
+| Streamlit                 | Interactive user interface                         |
+| Hugging Face              | Provides the pretrained embedding model            |
+| Streamlit                 | Interactive user interface and application hosting |
 
 ### Models
 
@@ -88,7 +89,6 @@ Data-Engineering-Knowledge-Assistant/
 │       ├── python_basics.md
 │       └── sql_fundamentals.md
 │
-├── chroma_db/
 │
 ├── app.py
 ├── data_loader.py
@@ -104,7 +104,6 @@ Data-Engineering-Knowledge-Assistant/
 │
 ├── evaluation_results.csv
 ├── requirements.txt
-├── .env
 ├── .gitignore
 └── README.md
 ```
@@ -158,13 +157,14 @@ Replace the placeholder with your own Groq API key.
 
 ### 5. Build the Vector Database
 
-Run:
+The application automatically creates the ChromaDB vector database if it does not exist or is empty.
+
+There is no need to manually build the database before running the application.
+
+You can also create it manually by running:
 
 ```bash
 python vector_store.py
-```
-
-This creates the persistent ChromaDB vector database using the knowledge base documents.
 
 ### 6. Run the Application
 
