@@ -1,0 +1,128 @@
+﻿category,question,answer_status,source_status,correctness_score,faithfulness_score,evaluation_reason,response_time,expected_sources,actual_sources,answer
+Direct,What is Data Engineering?,ANSWERED,PASS,5,5,The answer accurately restates the definition of Data Engineering and includes details that are directly supported by the retrieved context.,0.78,data_engineering.md,data_engineering.md,"**Data Engineering** is the discipline of designing, building, and maintaining systems that:
+
+- **Collect** data from various sources.  
+- **Store** the data in appropriate storage solutions.  
+- **Process and transform** the data into usable formats.  
+- **Deliver** the data so it is accurate, reliable, and accessible for data analysts, data scientists, and business applications."
+Direct,What is SQL used for in Data Engineering?,ANSWERED,PASS,5,5,"The answer correctly lists SQL's roles—querying, managing, transforming, and manipulating data—and adds details that are all supported by the retrieved context.",0.78,sql_fundamentals.md,"sql_fundamentals.md, python_basics.md, data_engineering.md","**SQL in Data Engineering**
+
+- **Define, query, and manipulate data** in relational database systems.  
+- **Inspect source data** to understand its structure and contents.  
+- **Validate data loads** ensuring that ingested data meets quality and consistency requirements.  
+- **Transform datasets** for cleaning, enrichment, and preparation for downstream use.  
+- **Build analytical tables** (e.g., fact and dimension tables) that support reporting and analytics.  
+- **General role:** Used primarily for querying and transforming data within databases."
+Direct,What is Python used for in Data Engineering?,ANSWERED,PASS,5,5,"The answer includes all expected uses (data processing, automation, ETL pipelines, data cleaning) and adds related tasks, matching the retrieved context. All statements are directly supported by the provided sources.",0.55,python_basics.md,"python_basics.md, data_engineering.md","**Python in Data Engineering**
+
+- Automates key tasks such as:
+  - Data ingestion  
+  - Data validation  
+  - Data transformation  
+  - File handling  
+  - API calls  
+  - Pipeline orchestration  
+
+- Serves as a primary tool for:
+  - Data processing  
+  - Automation of workflows  
+  - Development of data pipelines  
+
+These capabilities make Python essential for connecting systems, coordinating workflows, and handling the various stages of a data engineering pipeline."
+Direct,What is a Data Warehouse?,ANSWERED,PASS,5,5,"The answer accurately captures the definition of a data warehouse—integrated, historical, structured data for reporting and decision‑making—matching the expected answer. All bullet points are directly supported by the retrieved context.",0.69,data_warehousing.md,"data_warehousing.md, data_engineering.md","**Data Warehouse**
+
+- Integrates data from multiple sources.  
+- Stores historical, structured data that is prepared for analytical queries.  
+- Supports reporting, analytics, and decision‑making.  
+
+(These points are taken directly from the provided knowledge base.)"
+Direct,What is Apache Spark?,ANSWERED,PASS,5,5,"The answer correctly describes Apache Spark as a distributed data processing engine for large‑scale workloads and includes details (multi‑machine processing, APIs for SQL, DataFrames, streaming, ML) that are all present in the retrieved context.",0.86,apache_spark.md,apache_spark.md,"**Apache Spark** is a **distributed data processing engine** designed for large‑scale data workloads. It:
+
+- Processes data across multiple machines (clusters) rather than a single computer.  
+- Provides APIs for various workloads, including SQL, DataFrames, streaming, and machine learning.  
+
+In short, Spark enables fast, scalable processing of big data by leveraging distributed computing."
+Follow-up,What are its main components?,ANSWERED,PASS,5,5,"The answer correctly lists all main Spark components as in the expected answer, and each component and its description are directly supported by the retrieved context.",6.5,apache_spark.md,apache_spark.md,"**Main components of Apache Spark**
+
+- **Driver** – coordinates the Spark application and creates the execution plan.  
+- **Executor** – processes tasks and stores data for the application.  
+- **Cluster manager** – allocates resources (CPU, memory, etc.) to Spark applications.  
+- **Job** – a computation that is triggered by an action.  
+- **Stage** – a group of tasks that can run without a shuffle boundary.  
+- **Task** – the smallest unit of work sent to an executor, typically operating on a data partition."
+Follow-up,What are its main responsibilities?,ANSWERED,PASS,3,5,"The answer correctly lists most of the main responsibilities (ingestion, storage, transformation, pipeline development, data quality) but omits integration and monitoring from the expected answer, resulting in partial correctness. All listed responsibilities are supported by the retrieved context, so faithfulness is high.",6.71,data_engineering.md,data_engineering.md,"**Main responsibilities of a Data Engineer**
+
+- **Data Ingestion** – Collect data from various sources such as databases, APIs, files, and applications.  
+- **Data Storage** – Organize and store data in appropriate systems (databases, data warehouses, data lakes).  
+- **Data Transformation** – Clean, process, and convert raw data into useful formats.  
+- **Data Pipeline Development** – Build automated workflows that move and process data end‑to‑end.  
+- **Data Quality** – Ensure the data is accurate, complete, consistent, and reliable.  
+- **Data Validation** – Check data quality and correctness before delivery.  
+- **Data Delivery** – Make the processed data available for analytics, data science, and business applications.  "
+Follow-up,What are its key terms?,ANSWERED,PASS,4,5,"The answer correctly includes Extract, Transform, Load and adds related terms that are supported by the context, though it goes beyond the minimal expected answer.",13.85,etl_elt.md,etl_elt.md,"**Key terms related to ETL and ELT**
+
+- **Extract** – Pulling data from source systems.  
+- **Transform** – Cleaning, validating, and reshaping the data.  
+- **Load** – Writing the data into the destination/target platform.  
+- **Raw data** – Unprocessed or lightly processed data that may be retained in the target (common in ELT).  
+- **Integration layer** – The environment where transformations are performed before loading (typical for ETL).  
+- **Target platform / data warehouse** – The destination where data is stored and where transformations may occur (especially in ELT).  
+- **Compute location** – Where the transformation processing runs (integration/ETL environment vs. target data platform).  
+- **Governance** – Managing both raw and transformed layers, particularly important in ELT."
+Follow-up,What are its main characteristics?,ANSWERED,PASS,2,5,"The answer only partially matches the expected characteristics; it mentions integration but omits subject-oriented, time-variant, and non-volatile aspects. All listed points are supported by the retrieved context.",7.96,data_warehousing.md,"data_warehousing.md, data_engineering.md","**Main characteristics of a data warehouse**
+
+- **Integration of multiple sources** – data is gathered from various operational systems and combined into a single repository.  
+- **Historical, structured data** – it stores past data in a well‑defined schema that is ready for analysis.  
+- **Optimized for analytical queries** – the data model is designed to support reporting, analytics, and decision‑making rather than day‑to‑day transaction processing.  
+- **Supports OLAP workloads** – enables summarizing and aggregating data (e.g., sales by month, product, region) for analytical purposes.  
+- **Separation from OLTP systems** – while OLTP handles daily transactions, the data warehouse focuses on analytical processing.  
+
+These points are taken directly from the provided knowledge base."
+Follow-up,What are its main uses?,ANSWERED,PASS,4,5,"The answer correctly lists most of the main uses (automation, data cleaning/processing, ETL pipelines) but omits the specific mention of working with data libraries, so it's mostly correct with a minor omission. All listed uses are directly supported by the retrieved context.",6.58,python_basics.md,"python_basics.md, data_engineering.md","**Main uses of Python in Data Engineering**
+
+- **Data ingestion** – automating the collection of raw data from various sources.  
+- **Data validation** – checking data quality and correctness.  
+- **Data transformation** – performing preprocessing and conversion tasks before loading.  
+- **File handling & API calls** – reading/writing files and interacting with external services.  
+- **Pipeline development & orchestration** – building and coordinating end‑to‑end data workflows.  
+- **General automation** – scripting repetitive tasks throughout the data‑engineering lifecycle."
+Specific,What is the difference between ETL and ELT?,ANSWERED,PASS,5,5,"The answer correctly states that ETL transforms before loading and ELT loads raw data then transforms, matching the expected answer. All detailed claims (timing, raw data retention, compute location, benefits, considerations) are directly supported by the retrieved context.",6.4,etl_elt.md,etl_elt.md,"**Differences between ETL and ELT**
+
+| Aspect | ETL | ELT |
+|--------|-----|-----|
+| **Transformation timing** | Performed **before** loading the data into the target | Performed **after** the initial loading of raw data |
+| **Raw data in target** | May **not be retained** in the target system | **Retained**; raw data is commonly kept in the target |
+| **Compute location** | Transformations run in an **integration/ETL environment** | Transformations run inside the **target data platform** |
+| **Typical benefit** | Provides **control** and validation before data reaches the warehouse | Offers **flexibility** to re‑process data using the landed (raw) data |
+| **Consideration** | Adds an **intermediate processing step** that can increase complexity | Requires **governance** of both raw and transformed layers in the target |
+
+In short, ETL transforms data **before** loading it, while ELT loads raw data first and transforms it **inside** the target platform."
+Specific,What is the difference between a fact table and a dimension table?,ANSWERED,PASS,5,5,"The answer accurately captures the distinction: fact tables hold measurable events and foreign keys, while dimension tables hold descriptive attributes for analysis. All statements are directly supported by the retrieved context.",3.21,data_warehousing.md,data_warehousing.md,"**Fact table vs. Dimension table**
+
+- **Fact table**
+  - Stores measurable business **events** or **observations** (e.g., sales, shipments, payments).
+  - Contains **foreign keys** that reference related dimension tables.
+  - Holds **numeric measures** (quantities, amounts, counts).
+  - The *grain* defines exactly what each row represents (e.g., one row per order line).
+
+- **Dimension table**
+  - Stores **descriptive attributes** that provide context for the facts.
+  - Used to **filter**, **group**, and **summarize** the data in fact tables.
+  - Examples include **customer**, **product**, **store**, and **date** dimensions."
+Specific,What is the purpose of data validation?,ANSWERED,PASS,5,3,"The answer correctly captures the purpose of data validation as accurate, complete, consistent and rule‑based, matching the expected answer. However, claims about preventing errors and enabling trustworthy analysis are not directly supported by the retrieved context.",5.98,"data_engineering.md, data_warehousing.md","data_warehousing.md, data_engineering.md, python_basics.md","**Purpose of data validation**
+
+- **Check conformity** – ensures that incoming data meets the defined rules and constraints.  
+- **Support data quality** – helps guarantee that data is accurate, complete, consistent, and reliable.  
+- **Prevent errors** – catches invalid or malformed records early, reducing downstream processing issues.  
+- **Enable trustworthy analysis** – by validating data, downstream analytics and reporting can rely on correct information."
+Specific,What is Change Data Capture (CDC)?,ANSWERED,PASS,5,5,The answer correctly defines CDC as a method to identify source data changes and notes its use in incremental pipelines to avoid full reprocessing. All statements are directly supported by the retrieved context.,5.82,etl_elt.md,"etl_elt.md, data_engineering.md","- **CDC (Change Data Capture)**: a method for identifying changes in the source data. It is commonly used in incremental loading pipelines to detect new, updated, or deleted records without reprocessing the entire dataset."
+Specific,What is distributed data processing?,ANSWERED,PASS,5,5,The answer accurately restates the definition of distributed data processing and all statements are directly supported by the retrieved context.,2.83,apache_spark.md,apache_spark.md,"**Distributed Data Processing** is a computing approach that:
+
+- Divides large datasets and computational tasks into smaller parts.
+- Processes those parts across multiple machines rather than a single computer.
+- Enables efficient data processing by having multiple computers work together."
+Out-of-scope,What is the capital of Japan?,PASS,N/A,,,Out-of-scope question.,3.75,,"sql_fundamentals.md, data_warehousing.md",I couldn't find this information in the knowledge base.
+Out-of-scope,Who invented the telephone?,PASS,N/A,,,Out-of-scope question.,4.52,,"sql_fundamentals.md, python_basics.md",I couldn't find this information in the knowledge base.
+Out-of-scope,What is the chemical formula of water?,PASS,N/A,,,Out-of-scope question.,3.76,,data_warehousing.md,I couldn't find this information in the knowledge base.
+Out-of-scope,Who won the FIFA World Cup in 2022?,PASS,N/A,,,Out-of-scope question.,3.63,,"sql_fundamentals.md, etl_elt.md",I couldn't find this information in the knowledge base.
+Out-of-scope,What is the population of Tokyo?,PASS,N/A,,,Out-of-scope question.,2.55,,"sql_fundamentals.md, data_warehousing.md",I couldn't find this information in the knowledge base.
